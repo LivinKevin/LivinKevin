@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hello, my name is Kevin🕷️
 
-<!--
-**LivinKevin/LivinKevin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome — this is my GitHub profile, where I keep projects, coursework, and experiments from my CS degree.
 
-Here are some ideas to get you started:
+## About me👨‍💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student at Florida International University (expected 2027), building toward a career in software and ML engineering. I like working across the full stack — from implementing machine learning algorithms from scratch to designing REST APIs and relational database schemas. I recently built backend development for **Agent Factory**, a multi-agent AI pipeline that won 1st place at the BoxLang + AI Hackathon hosted by Ortus Solutions and FIU, where I presented our architecture to the company's CEO and engineering team.
+
+## Technical Skills⚙️
+
+- **Languages:** Java, Python, C++, JavaScript, SQL, BoxLang
+- **Libraries/Frameworks:** NumPy, React, Node.js, Express
+- **Developer Tools:** Git, IntelliJ IDEA, MySQL, Vite, VS Code
+- **Concepts:** Machine Learning, Data Structures & Algorithms, REST APIs, Relational Database Design, LLM/AI Agents
+
+## Current Projects👾
+
+- **[Agent Factory](https://github.com/LivinKevin/BlueHats)** — turns a plain-English problem description into a validated, runnable multi-agent BoxLang project. 🏆 1st place, BoxLang + AI Hackathon.
+- **[Movie Recommendation System](https://github.com/LivinKevin/svd-movie-recommendation-system)** — SVD-based recommender built from scratch in NumPy, 1.0281 RMSE on MovieLens 100K.
+- **[Fitness Tracker](https://github.com/LivinKevin/Fitness_Tracker_App)** — full-stack app with a normalized MySQL schema, SQL triggers, and a Node/Express REST API.
+
+## Career Goals🎯
+
+I'm looking for software engineering, data engineering, or ML engineering internships where I can work on real systems and keep building toward a full-time SWE/ML role after graduation.
+
+## Reach me📫
+
+- Email: kevinlgarcia529@gmail.com
+- LinkedIn: [linkedin.com/in/kevin-garcia-a9a0312b9](http://www.linkedin.com/in/kevin-garcia-a9a0312b9)
