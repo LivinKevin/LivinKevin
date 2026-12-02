@@ -13,11 +13,11 @@ I'm a Computer Science student at Florida International University (expected 202
 - **Developer Tools:** Git, IntelliJ IDEA, MySQL, Vite, VS Code
 - **Concepts:** Machine Learning, Data Structures & Algorithms, REST APIs, Relational Database Design, LLM/AI Agents
 
-## Current Projects👾
+## Recent Projects👾
 
 - **[Agent Factory](https://github.com/LivinKevin/BlueHats)** — turns a plain-English problem description into a validated, runnable multi-agent BoxLang project. 🏆 1st place, BoxLang + AI Hackathon.
+- **[Job Tracker](https://github.com/LivinKevin/job_tracker)** — Flask + MySQL app that tracks applications and ranks job postings by skill match, with 22 CRUD routes and a SQL-driven dashboard.
 - **[Movie Recommendation System](https://github.com/LivinKevin/svd-movie-recommendation-system)** — SVD-based recommender built from scratch in NumPy, 1.0281 RMSE on MovieLens 100K.
-- **[Fitness Tracker](https://github.com/LivinKevin/Fitness_Tracker_App)** — full-stack app with a normalized MySQL schema, SQL triggers, and a Node/Express REST API.
 
 ## Career Goals🎯
 
