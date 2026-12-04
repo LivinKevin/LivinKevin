@@ -26,4 +26,4 @@ I'm looking for software engineering, data engineering, or ML engineering intern
 ## Reach me📫
 
 - Email: kevinlgarcia529@gmail.com
-- LinkedIn: [linkedin.com/in/kevin-garcia-a9a0312b9](http://www.linkedin.com/in/kevin-garcia-a9a0312b9)
+- LinkedIn: [linkedin.com/in/kevin-garcia-dev](http://www.linkedin.com/in/kevin-garcia-dev)
